@@ -61,6 +61,31 @@ O script aceita arquivos com estas extensoes:
 - `.tiff`
 - `.webp`
 
+## Nome e ordem das imagens
+
+Para o PDF sair na ordem esperada, coloque as imagens dentro da pasta configurada em `images_dir` e use nomes com numeracao no arquivo, por exemplo:
+
+```text
+001.jpg
+002.jpg
+003.jpg
+```
+
+Regras usadas pelo script:
+
+- ele procura o primeiro numero encontrado no nome do arquivo
+- arquivos com numero aparecem primeiro no PDF
+- a ordem das paginas segue esse numero em ordem crescente
+- arquivos sem numero vao para o final, em ordem alfabetica
+
+Exemplos:
+
+- `1.jpg`, `2.jpg`, `10.jpg`
+- `pagina_01.png`, `pagina_02.png`, `pagina_03.png`
+- `scan_001.jpeg`, `scan_002.jpeg`
+
+Se voce quer evitar ambiguidade, prefira nomes com zeros a esquerda, como `001`, `002`, `003`.
+
 ## Estrutura esperada
 
 ```text
