@@ -1,0 +1,9 @@
+# Pasta onde estao as imagens que serao convertidas.
+images_dir: images
+
+# Nome do PDF gerado.
+output: images.pdf
+
+# Qualidade de 1 a 100.
+# Valores menores reduzem a resolucao das paginas e o tamanho final do PDF.
+quality: 80

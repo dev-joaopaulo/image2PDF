@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Entradas locais
+images/
+
+# Saidas geradas
+*.pdf
